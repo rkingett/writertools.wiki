@@ -1,0 +1,1 @@
+[My website](http://blindjournalist.wordpress.com/) is where you can contact me and read my writing
