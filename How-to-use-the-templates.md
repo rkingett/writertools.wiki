@@ -22,7 +22,7 @@ As of right now, I have created four macros. Not all macros are included in ever
 1. Create a new chapter. For the Novel template.
 2. Create a new chapter with title. For the novel template.
 3. Automatically updates all fields in the document, including header, For all templates with macros. It saves the document, then closes Word.
-3. Scene break. For all templates with macros. Creates a centered pound  sign then creates a new line, left aligned, ready for you to start typing again.
+4. Scene break. For all templates with macros. Creates a centered line with three asterisks then creates a new line, left aligned, ready for you to start typing again.
 
 ## Macro keyboard commands.
 
