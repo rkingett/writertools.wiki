@@ -1,3 +1,5 @@
+These templates were adapted from [Shun's templates.](https://www.shunn.net/format/templates.html) but my templates rely on more fields and less macros, and makes some aspects easier for keyboard users by automating some of the process, such as creating a new chapter.
+
 These templates all make use of [fields and field codes](https://support.microsoft.com/en-us/office/insert-edit-and-view-fields-in-word-c429bbb0-8669-48a7-bd24-bab6ba6b06bb?ui=en-US&rs=en-US&ad=US) to provide an almost automated experience. The macro enabled templates provide some extra functionality but the field codes will work without the macros.
 
 The field codes contained in these templates will automatically change when a user updates the fields with F9. Here are the field codes and what they do.
