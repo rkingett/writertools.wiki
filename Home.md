@@ -1,3 +1,5 @@
+# Introduction.
+
 Welcome to the wiki! The tools and otherwise are detailed in the various pages on this wiki. Below, you will find an introduction.
 
 Thanks for dropping by! I am a writer that is constantly trying to make my workflow a bit easier. When friends started asking me to share  my templates and macros, I thought that they would be helpful to someone else.
