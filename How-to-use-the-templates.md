@@ -1,4 +1,4 @@
-These templates were adapted by [Robert Kingett](http://blindjournalist.wordpress.com/) and made to be used on more modern computers.
+# Template guide and overview.
 
 These templates were adapted from [Shun's templates.](https://www.shunn.net/format/templates.html) but my templates rely on more fields and less macros, and makes some aspects easier for keyboard users by automating some of the process, such as creating a new chapter.
 
@@ -19,18 +19,19 @@ If you're using the templates that do not contain macros, you will need to updat
 
 ## What do the macros do?
 
-As of right now, I have created six macros. Not all macros are included in every template. Below, you can get an overview of the macros created and what they do.
+As of right now, I have created the below macros. Not all macros are included in every template. Below, you can get an overview of the macros created and what they do.
 
-1. Create a new chapter. For the Novel template. Inserts a page break, makes the chapter a heading level 2, and then creates 2 paragraph breaks and starts your cursor below the chapter.
-2. Create a new chapter with title. For the novel template. Inserts a page break, makes the chapter number a heading level 2, and then the chapter title a heading level 3 below the chapter number, inserts 2 paragraph breaks, then places your cursor in the propper position to write.
-3. Automatically updates all fields in the document, including header, For all templates with macros. It saves the document, then closes Word.
-4. Scene break. For all templates with macros. Creates a centered line with three asterisks then creates a new line, left aligned, ready for you to start typing again.
-5. CleanDialog. Word has a longstanding bug where characters after an opening quote are not capitalized, even when starting a new sentance. This makes all of those characters capital letters.
-6. QFix. Removes tab stops, extra line spaces, extra paragraph spaces, changes the formatting to Times new Roman, 12 PT, indents paragraphs 0.5 inches from left margin, and removes double punctuation, such as double periods or double question marks. It will also make sure font is consistently applied. If it is not, the macro will replace everything with Times New Roman. It will also fix double spacebar typos, turning those into single presses of the spacebar.
+1. AutoClose, Automatically updates all fields in the document, including header, For all templates with macros. It saves the document, then closes Word.
+2. Scene break. For all templates with macros. Creates a centered line with three asterisks then creates a new line, left aligned, ready for you to start typing again.
+3. QFix. Deletes extra line spaces, extra white space, clears all extra formatting except for Shun formatting, deletes accidental double spacing after periods, fixes ellipsis problems.
+4. CleanDialog. Capitalizes words after an opening quotation mark. Microsoft still won't fix this bug, and I couldn't get used to hitting the shift key, so I made this. This will capitalize every letter after an opening quotation mark. It's mainly for us lazy writers that don't hit the shift key when writing dialog.
 
-## Macro keyboard commands.
+## Page breaks.
 
-These will not work on the templates without macros.
+These templates use headings for chapter breaks because it is far cleaner and easier for navigation. The main 2 heading styles you will use are heading 1, and heading 2.
 
-1. Alt C. Runs the NewChapter Macro. inserts a page break, then creates a new chapter number, then starts you off on the next paragraph automatically.
-2. Alt T runs the NewChapterWithTitle macro. It creates a page break, creates a chapter number, then creates a chapter name, then puts your cursor in the perfect position for writing.
+Microsoft Word has a setting that will allow you to automatically start headings on a new page. I had Macros that did this previously, but this was very slow, and very cumbersome.
+
+I changed all heading 2 styles in this document to start on a new page. This should make your writing far easier and you won't have hard page breaks in manuscripts. For this to work, you need to use heading 2 styles as your chapters.
+
+To use the heading 2 style, you press and hold control and alt together. While holding down Control, and alt, press 2. That will make a heading level 2.
