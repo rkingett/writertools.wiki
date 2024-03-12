@@ -8,4 +8,4 @@ I am not a coder by day. I mainly make these as a hobby and it won't go beyond a
 
 ## Why don't you update these often with features?
 
-Simply put, I am tired, and [I am busy writing all kinds of things.](https://blindjournalist.wordpress.com/writings/) I'll update it if something breaks but until then, these templates will be pretty stationary.
+Simply put, I am tired, and [I am busy writing all kinds of things.](https://robertkingett.com/writings/) I'll update it if something breaks but until then, these templates will be pretty stationary.
